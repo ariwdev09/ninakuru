@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ninakuru: páginas web para negocios</title><meta name="description" content="Páginas web para cualquier negocio. Entra a páginas de verdad, ponles el nombre y el color de tu negocio, y pide la tuya con tus cambios. Desde S/ 300.">
+<meta property="og:title" content="Ponle tu nombre a esta página"><meta property="og:description" content="Pruébala con el nombre y el color de tu negocio. Desde S/ 300."><meta property="og:image" content="https://ariwdev09.github.io/ninakuru/img/compartir.jpg"><meta property="og:type" content="website"><meta property="og:locale" content="es_PE"><meta name="theme-color" content="#0a1128">
+<link rel="icon" href="img/icono.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="stylesheet" href="estilo.css?v=3"></head><body>
+<a class="saltar" href="#contenido" id="saltar">Ir al contenido</a>
+<header id="barra"><a class="marca" href="#inicio"><svg viewBox="0 0 64 60" aria-hidden="true"><g class="alas" fill="#4be3c4"><path d="M31 27C24 9 13 5 7 9c-6 5 3 21 24 18z"/><path d="M33 27C40 9 51 5 57 9c6 5-3 21-24 18z"/></g><path class="luz" d="M32 24c8 0 13 8 13 17S39 58 32 58 19 50 19 41s5-17 13-17z" fill="#ffd34d"/><path d="M32 39c4 0 6 4 6 8s-3 7-6 7-6-3-6-7 2-8 6-8z" fill="#fff8dc"/><circle cx="32" cy="22" r="5.5" fill="#fff8dc"/></svg><span>ninakuru</span></a><nav aria-label="Secciones"><a href="#probar">Probar</a><a href="#planes">Precios</a><a href="#ayuda">Dudas</a><a href="#pedir" class="fuerte">Pedir la mía</a></nav></header>
+<main id="contenido">
+
+<section id="inicio" class="vista">
+  <div class="calle" id="calle"><div class="escena"><canvas id="lienzo" aria-hidden="true"></canvas><div class="sombra"></div>
+    <div class="parada portada" data-i="0"><h1 tabindex="-1">Enciende tu negocio en internet.</h1><label for="negocio">Escribe su nombre y mira el letrero</label><input id="negocio" maxlength="26" autocomplete="organization" placeholder="Tu negocio"><p class="baja">Ninakuru es luciérnaga en quechua. Baja y síguela: cada vitrina es una página que puedes usar.</p></div>
+    <div id="paradas"></div>
+    <div class="parada" data-i="9"><h2>El siguiente letrero es <span class="mio">el tuyo</span>.</h2><p>Eliges una de estas como punto de partida, o empezamos de cero.</p><p class="bots"><a class="boton" href="#pedir">Pedir la mía</a><a class="boton hueco" href="#planes">Ver precios</a></p></div>
+    <div class="puntos" id="puntos" role="group" aria-label="Locales de la calle"></div></div></div>
+
+  <div class="todos" id="todos"><canvas id="enjambre" aria-hidden="true"></canvas><div class="todos__t"><h2>Si tiene clientes, cabe aquí.</h2><p>Toca un negocio y las luciérnagas lo dibujan.</p></div><div class="todos__p"><p id="tDice" aria-live="polite"></p><div class="todos__l" id="tLista" role="group" aria-label="Tipos de negocio"></div></div></div>
+
+  <div class="cambia" id="cambia"><div class="cambia__t"><h2>Cámbialo todo. De verdad, todo.</h2><p>La plantilla es solo por dónde empezar. Cada capa se cambia a tu gusto, o la dibujo desde cero.</p><div class="capasC" id="capasC" role="group" aria-label="Capas de la página"></div><p class="cuantas" id="cuantas" role="status"></p><p class="fino">Colores, fotos, letras, textos y secciones cambian en todos los planes. Lo que hace, la animación y el dibujo desde cero, desde Atiende.</p></div>
+    <div class="mesa3"><div class="pieza" id="pieza"><div class="z z-foto" data-k="negocio"><span class="z-marca"></span></div><div class="z z-color" data-k="color"></div><div class="z z-letra" data-k="letra"></div><div class="z z-orden" data-k="orden"></div><div class="z z-funcion" data-k="funcion"></div><div class="z z-mueve" data-k="mueve"><i></i></div></div></div></div>
+
+  <div class="hacer" id="hacer"><div class="hacer__cab"><h2>Así se hace la tuya</h2><p>Un hotel de ejemplo, del primer mensaje al día en que abre en internet.</p></div>
+    <div class="hacer__g"><ol id="pasos">
+      <li><b>Me cuentas</b><p>Qué vendes, qué te preguntan siempre y qué te gustaría distinto. Con eso firmamos un acuerdo de una hoja.</p><small>Día 0. Pagas la mitad.</small></li>
+      <li><b>Armo la estructura</b><p>Primero el orden: qué ve tu cliente al entrar y dónde toca para pedir. Todavía sin fotos ni color.</p><small>Días 1 y 2</small></li>
+      <li><b>Le pongo tu negocio</b><p>Tus fotos, tus precios, tus palabras y el movimiento. Recibes un enlace privado y la abres en tu celular.</p><small>Desde el día 3</small></li>
+      <li><b>Pides tus cambios</b><p>«Quiero verde en vez de dorado.» Me lo escribes tal cual y lo ves cambiado en el mismo enlace.</p><small>1 ronda en Presencia, 2 en Atiende</small></li>
+      <li><b>Abre en internet</b><p>Con tu propia dirección. Te enseño a usarla, y los cambios pequeños siguen gratis de 1 a 3 meses.</p><small>Día 5 o día 10, según el plan. Pagas el resto.</small></li></ol>
+      <div class="mesa"><div class="vent" id="vent"><p class="url"><span id="url">enlace privado</span></p><div class="capas">
+        <div class="capa chat"><p>Hola, tengo un hotel de 14 cuartos. Me llaman de noche y no contesto.</p><p>Quiero que elijan su cuarto y me llegue la reserva escrita.</p><p class="yo">¿Qué es lo que más te preguntan?</p><p>Si hay cochera y a qué hora es el desayuno.</p></div>
+        <img class="capa" src="img/paso-2.webp" width="1024" height="640" alt="La página sin fotos ni colores, solo con su orden" loading="lazy"><img class="capa" src="img/paso-3.webp" width="1024" height="640" alt="La página con fotos, color dorado y el nombre del hotel" loading="lazy"><img class="capa" src="img/igual-0.webp" width="1024" height="640" alt="La misma página, ahora en verde" loading="lazy">
+        <div class="capa final"><img src="img/igual-0.webp" width="1024" height="640" alt="La página terminada, con su propia dirección" loading="lazy"><p>Hola, Hotel Mirador, quiero reservar:<br>Cuarto matrimonial, 3 noches<br>Llego el viernes a las 7 p. m.</p></div></div></div></div></div></div>
+
+  <div class="gana"><div class="ancho"><div class="gana__cab"><h2>Qué gana <select id="gRubro" aria-label="Tu rubro"></select></h2></div><div class="tabla" id="gTabla"></div><p class="gana__pie" id="gPie"></p></div></div>
+
+  <div class="cierre"><p class="neon" id="neon" aria-hidden="true">Tu negocio</p><h2>Desde <span id="desde"></span>, con dominio incluido.</h2><p class="bots"><a class="boton" href="#pedir">Pedir la mía</a><a class="boton hueco" href="#probar">Probar una plantilla</a></p></div>
+</section>
+
+<section id="probar" class="vista taller" hidden><div class="panel"><h1 tabindex="-1">Ponle tu nombre.</h1>
+  <div class="rubros" id="pRubros" role="group" aria-label="Plantilla"></div>
+  <div class="par"><div><label for="pNeg">Tu negocio</label><input id="pNeg" maxlength="26" autocomplete="organization" placeholder="Tu negocio"></div><div><label for="pCiu">Ciudad</label><input id="pCiu" maxlength="24" autocomplete="address-level2" placeholder="Tu ciudad"></div></div>
+  <p class="et" id="etCol">Color</p><div class="colores" id="pCol" role="group" aria-labelledby="etCol"></div>
+  <p class="et">Ir a</p><div class="rubros chicos" id="pVis"></div>
+  <p class="reto" id="pReto"></p><p class="cuesta" id="pCuesta"></p><p class="bots"><a class="boton" href="#pedir">Quiero esta, con mis cambios</a></p></div>
+  <div class="visor"><div class="modo" role="group" aria-label="Tamaño"><button data-v="pc" aria-pressed="true">Computadora</button><button data-v="cel" aria-pressed="false">Celular</button><a id="abrir" target="_blank" rel="noopener">Pantalla completa</a></div><div class="aparato pc" id="aparato"><iframe id="visor" title="Plantilla en uso"></iframe></div></div></section>
+
+<section id="planes" class="vista hoja" hidden><h1 tabindex="-1">Lo que cuesta</h1><p class="guia">Pago único. El dominio del primer año ya está dentro.</p><div class="planes" id="lista"></div><p class="fino" id="fino"></p>
+  <h2 class="mt">Qué trae cada uno</h2><div class="desliza"><table id="compara"></table></div></section>
+
+<section id="pedir" class="vista hoja" hidden><div class="camino" id="camino"></div>
+  <div class="dos"><form id="f" novalidate>
+    <div class="paso" data-p="0"><h1 tabindex="-1">Cuéntame de tu negocio</h1><div class="par"><div><label for="neg2">¿Cómo se llama?</label><input id="neg2" maxlength="26" autocomplete="organization"></div><div><label for="ciudad">¿En qué ciudad está?</label><input id="ciudad" maxlength="24" autocomplete="address-level2"></div></div><label for="rubro">¿A qué se dedica?</label><select id="rubro"></select>
+      <fieldset><legend id="lGana">Esto puede hacer tu página. Marca lo que te serviría.</legend><div class="ganas" id="fGana"></div></fieldset></div>
+    <div class="paso" data-p="1" hidden><h1 tabindex="-1">¿Desde dónde partimos?</h1><p class="guia">Es el punto de partida, no el resultado. En el siguiente paso me dices qué cambiar.</p><div class="bases" id="fBase"></div></div>
+    <div class="paso" data-p="2" hidden><h1 tabindex="-1">Hazla tuya</h1><p class="guia">Llena solo lo que tengas claro. Lo demás lo vemos conversando.</p>
+      <p class="et" id="etC2">Tu color</p><div class="colores" id="fCol" role="group" aria-labelledby="etC2"></div>
+      <fieldset><legend>Secciones que quieres</legend><div class="fichas" id="fSec"></div></fieldset>
+      <label for="cambios">¿Qué le cambiarías a la plantilla?</label><textarea id="cambios" maxlength="500" rows="3" placeholder="Por ejemplo: la portada con el video de mi local, y los precios primero"></textarea>
+      <label for="distinto">¿Qué tiene tu negocio que no tiene otro?</label><textarea id="distinto" maxlength="500" rows="3" placeholder="Por ejemplo: la receta es de mi abuela y cocinamos con leña"></textarea>
+      <label for="funcion">¿Necesitas que haga algo especial?</label><textarea id="funcion" maxlength="400" rows="2" placeholder="Por ejemplo: que calcule el costo del delivery por zona"></textarea>
+      <label for="ref">¿Alguna página que te guste?</label><input id="ref" maxlength="200" placeholder="Pega el enlace">
+      <fieldset><legend>Ya tengo</legend><div class="fichas" id="fTengo"></div></fieldset></div>
+    <div class="paso" data-p="3" hidden><h1 tabindex="-1">Elige tu plan</h1><p class="guia" id="reco"></p><fieldset id="fp"></fieldset><fieldset id="ff"><legend>¿Cómo pagas?</legend><label class="op"><input type="radio" name="forma" value="unico" checked><span>Mitad al empezar y mitad al entregar</span></label><label class="op"><input type="radio" name="forma" value="cuotas"><span id="tcuotas"></span></label></fieldset><fieldset id="fe"><legend>¿Le sumamos algo?</legend></fieldset></div>
+    <div class="paso" data-p="4" hidden><h1 tabindex="-1">¿Cómo te respondo?</h1><div class="par"><div><label for="persona">Tu nombre</label><input id="persona" maxlength="40" autocomplete="name"></div><div><label for="cel">Tu celular</label><input id="cel" type="tel" inputmode="numeric" maxlength="15" autocomplete="tel-national"></div></div>
+      <label for="cuando">¿Cuándo te escribo?</label><select id="cuando"><option>Cualquier hora</option><option>En la mañana</option><option>En la tarde</option><option>En la noche</option></select>
+      <label for="sugiere">¿Algo más? Dudas, sugerencias, una fecha importante</label><textarea id="sugiere" maxlength="400" rows="2"></textarea>
+      <p class="et">Así me llega tu pedido</p><pre class="mensaje" id="mensaje"></pre></div>
+    <p class="error" id="error" role="alert"></p><div class="bots"><button type="button" class="boton" id="sigue">Siguiente</button><button type="button" class="boton" id="enviar" hidden>Enviar mi pedido</button><button type="button" class="liso" id="copiar" hidden>Copiar</button><button type="button" class="liso" id="atras" hidden>Atrás</button></div><p id="nota" role="status"></p></form>
+  <aside class="boleta"><div class="mini" id="mini"><iframe id="miniv" title="Tu página, en celular" tabindex="-1"></iframe></div><div class="cuentas"><h2 id="bneg"></h2><p id="bplan"></p><ol id="bpagos"></ol><p class="tot"><span>Total del primer año</span><strong id="btot"></strong></p><p class="sinpago">Al enviar no pagas nada.</p></div></aside></div></section>
+
+<section id="pagar" class="vista hoja" hidden><h1 tabindex="-1" id="pt">Tus pagos</h1><div id="pc"></div></section>
+
+<section id="ayuda" class="vista hoja" hidden><h1 tabindex="-1">Dudas y sugerencias</h1><div class="dos"><div class="faq">
+  <details open><summary>¿Mi página será igual a la plantilla?</summary><p>No. La plantilla ahorra tiempo, y por eso cuesta menos. Los textos, las fotos, los colores y las secciones son los tuyos. Desde Atiende, también cambia la portada y lo que la página sabe hacer.</p></details>
+  <details><summary>¿Y si ninguna plantilla se parece a lo que quiero?</summary><p>La dibujo desde cero, para tu negocio y no para tu rubro. Va desde el plan Atiende, por el mismo precio.</p></details>
+  <details><summary>¿Hacen para mi tipo de negocio?</summary><p>Sí. Las ocho plantillas son ejemplos. También hago ferreterías, estudios de abogados, veterinarias, agencias de turismo, academias con aula virtual y lo que tengas.</p></details>
+  <details><summary>He visto páginas más baratas. ¿Por qué esta cuesta S/ 300?</summary><p>Las hay, con una plantilla fija donde solo cambia tu nombre. Aquí cambia todo lo que se ve, y el dominio del primer año va incluido.</p></details>
+  <details><summary>¿Cómo pago?</summary><p>Primero envías tu pedido y firmamos un acuerdo de una hoja. Luego te mando un enlace con tus montos, tus fechas y a quién pagar. Con cada pago te lo mando actualizado.</p></details>
+  <details><summary>¿Qué necesito darte?</summary><p>Nombre, horario, dirección, lista de precios y fotos. Si no tienes fotos y estás en La Oroya, las tomo yo por <span data-x="fotos"></span>.</p></details>
+  <details><summary>¿Qué pago después del primer año?</summary><p><span data-r></span> al año por el dominio y por mantenerla en línea. El plan Gestiona sigue con su mensualidad.</p></details>
+  <details><summary>¿Y si quiero cambiar algo después?</summary><p>Los cambios pequeños están incluidos 1 mes en Presencia y 3 meses en Atiende. Luego puedes tomar el cuidado mensual de <span data-x="cuidado"></span>, o no tomar nada.</p></details>
+  <details><summary>¿Con quién trataste antes?</summary><p>Estoy empezando y aún no tengo clientes que mostrarte. Por eso puedes usar las plantillas antes de decidir, y el precio es de quien empieza.</p></details>
+  <details><summary>¿Qué significa Ninakuru?</summary><p>Luciérnaga, en quechua: <em>nina</em> es fuego y <em>kuru</em>, gusano. Un bicho chico que se ve desde lejos porque trae su propia luz.</p></details>
+  <details><summary>¿Quién la hace?</summary><p>Ariel, desde La Oroya, con ayuda de inteligencia artificial. Hablas siempre con la misma persona. <a href="https://ariwdev09.github.io/#quien-soy">Conóceme aquí</a>.</p></details></div>
+  <form id="fm" novalidate class="carta"><h2>Escríbeme</h2><div class="fichas" id="mTipo" role="radiogroup" aria-label="Motivo"><label><input type="radio" name="tipo" value="Tengo una duda" checked><span>Tengo una duda</span></label><label><input type="radio" name="tipo" value="Quiero un cambio en mi página"><span>Quiero un cambio</span></label><label><input type="radio" name="tipo" value="Tengo una sugerencia"><span>Una sugerencia</span></label></div><label for="mTexto">Tu mensaje</label><textarea id="mTexto" rows="5" maxlength="600"></textarea><label for="mNom">Tu nombre</label><input id="mNom" maxlength="40" autocomplete="name"><p class="error" id="mErr" role="alert"></p><button class="boton">Enviar</button></form></div></section>
+</main><footer>Las plantillas usan nombres, fotos, precios y opiniones de ejemplo. <a href="https://ariwdev09.github.io/">Hecho por Ariel</a></footer>
+<script src="config.js?v=3"></script><script src="precios.js?v=3"></script><script src="rubros.js?v=2"></script><script src="app.js?v=3"></script><script src="cambia.js?v=1"></script></body></html>
