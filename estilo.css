@@ -48,3 +48,12 @@ footer{background:var(--n);color:#d7def5;padding:18px;text-align:center;font-siz
 @media(max-width:350px){header{gap:0}nav a{padding:11px 4px;font-size:.84rem}nav .fuerte{padding:9px 7px}.marca svg{width:34px}}
 ::view-transition-old(root){animation:none}::view-transition-new(root){animation:enc .55s cubic-bezier(.3,.7,.2,1)}@keyframes enc{from{clip-path:circle(0 at var(--lx) var(--ly))}to{clip-path:circle(150vmax at var(--lx) var(--ly))}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* Marca completa: símbolo, nombre y qué es. La greca repite el tejido de las alas. */
+.marca__t{display:grid;line-height:1}.marca__t small{font-size:.82rem;font-weight:600;letter-spacing:0;color:#ffd34d;margin-top:5px}
+header.lisa::after{content:"";position:absolute;inset:100% 0 auto;height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12'%3E%3Cpath d='M0 0h24v4h-4v4h-4v4h-8V8H4V4H0z' fill='%234be3c4'/%3E%3Cpath d='M24 0h24v4h-4v4h-4v4h-8V8h-4V4h-4z' fill='%23ffd34d'/%3E%3C/svg%3E") 0 0/32px 8px repeat-x var(--n)}
+footer{padding:0;text-align:left}footer::before{content:"";display:block;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12'%3E%3Cpath d='M0 0h24v4h-4v4h-4v4h-8V8H4V4H0z' fill='%234be3c4'/%3E%3Cpath d='M24 0h24v4h-4v4h-4v4h-8V8h-4V4h-4z' fill='%23ffd34d'/%3E%3C/svg%3E") 0 0/48px 12px repeat-x}
+.pie{max-width:1240px;margin:auto;padding:44px clamp(18px,4vw,52px) 34px;display:grid;grid-template-columns:auto 1fr;gap:26px 60px;align-items:center}.pie__m{display:flex;align-items:center;gap:18px;color:#fff}.pie__m svg{width:96px;height:96px;overflow:visible}.pie__m b{font-size:2.7rem;letter-spacing:-.045em}.pie__m small{font-size:1.05rem}
+.pie__l{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 26px}.pie__l a{color:#fff;font-weight:700;display:inline-block;padding:11px 0}.pie p{grid-column:1/-1;margin:0}
+@media(max-width:900px){.marca{flex-direction:column;gap:1px!important}.marca svg{width:35px;height:35px}.marca__t b{font-size:.84rem;letter-spacing:-.02em}header .marca__t small{display:none}header{min-height:64px}.pie{grid-template-columns:minmax(0,1fr);gap:20px}.pie__l{justify-content:flex-start}.pie__m svg{width:78px;height:78px}.pie__m b{font-size:2.3rem}}
+@media(max-width:350px){.marca svg{width:31px;height:31px}.marca__t b{font-size:.74rem}}
